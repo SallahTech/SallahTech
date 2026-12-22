@@ -12,8 +12,11 @@ Frontend Team Lead and product engineer. I build AI features, fast React apps an
  
 | | What it does | |
 |---|---|---|
+| **[AssetChaser](https://assetchaser.sallahtech.dev)** | One link for clients to send files, answers and sign-offs. It chases them for you, and stops once everything is in. | private |
 | **[RotaSnap](https://rotasnap.app)** | Photo of a work rota in, shifts in your calendar out. A smudged cell gets flagged, never guessed. | [repo](https://github.com/SallahTech/onShift) |
 | **[Argus](https://argus.sallahtech.dev)** | Finds vulnerable dependencies, writes the patch and opens the pull request. Nothing merges until a person says yes. | [repo](https://github.com/SallahTech/argus) |
+| **[ChronoLoom](https://chronoloom.sallahtech.dev)** | Test a founder decision before you spend your runway on it. Each path runs 2,000 times and shows when the money runs out. | private |
+| **[FlightClaim](https://flightclaim.sallahtech.dev/en)** | Delayed or cancelled? See what you're owed under EU, UK or Turkish rules, with a link to every rule. | private |
 | **[ApplyKit](https://tailormicv.com)** | Rewrites a CV for each job using only what's already in it. I built it during my own job hunt. | [repo](https://github.com/SallahTech/job-tracker-cv) |
 | **[PingBot](https://getpingbot.vercel.app)** | Uptime alerts in Telegram. It watches all of the above. | [repo](https://github.com/SallahTech/pingBot) |
  
